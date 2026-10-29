@@ -1,0 +1,6 @@
+{
+  "name": "INGRAIN MEET AI",
+  "description": "Self-Hosted AI Meeting Assistant & Multilingual MOM Generator with Whisper & Ollama for Ingrain Architects.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

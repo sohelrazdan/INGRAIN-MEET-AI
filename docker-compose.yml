@@ -1,0 +1,89 @@
+version: '3.8'
+
+services:
+  # 1. Main Application & Express Backend
+  ingrain-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ingrain-web
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - NODE_ENV=production
+      - AI_SERVICE_URL=http://ingrain-ai:8000
+      - OLLAMA_URL=http://ingrain-ollama:11434
+      - OLLAMA_MODEL=qwen3:4b-instruct
+      - VEXA_API_URL=http://ingrain-bot:5000
+      - DISABLE_HMR=true
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - ingrain-ai
+      - ingrain-ollama
+
+  # 2. Local Python AI Microservice (faster-whisper STT)
+  ingrain-ai:
+    build:
+      context: ./ai_service
+      dockerfile: Dockerfile
+    container_name: ingrain-ai
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - OLLAMA_HOST=http://ingrain-ollama:11434
+      - OLLAMA_MODEL=qwen3:4b-instruct
+      - WHISPER_MODEL_SIZE=base
+      - DEVICE=auto
+      - MAX_CONCURRENT_TRANSCRIBES=2
+    volumes:
+      - ./data:/app/data
+      - whisper_cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  # 3. Local Ollama Instance (qwen3:4b-instruct / qwen2.5:7b-instruct)
+  ingrain-ollama:
+    image: ollama/ollama:latest
+    container_name: ingrain-ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  # 4. Vexa Meeting Bot Runner (Google Meet, Teams, Zoom)
+  ingrain-bot:
+    build:
+      context: ./bot_service
+      dockerfile: Dockerfile
+    container_name: ingrain-bot
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - AI_SERVICE_URL=http://ingrain-ai:8000
+    volumes:
+      - ./data:/app/data
+
+volumes:
+  ollama_models:
+    name: ingrain_ollama_models
+  whisper_cache:
+    name: ingrain_whisper_cache

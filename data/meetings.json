@@ -1,0 +1,389 @@
+[
+  {
+    "id": "meet-mvtf8os0",
+    "title": "Juhu Luxury Penthouse - Structural Load & HVAC Coordination",
+    "createdAt": "2026-10-29T10:49:54.502Z",
+    "date": "Not specified",
+    "duration": "Not specified",
+    "sourceType": "upload",
+    "status": "ready",
+    "detectedLanguage": "Hinglish (Hindi + English)",
+    "targetLanguage": "en",
+    "transcript": {
+      "fullText": "Ar. Sneha Roy (Principal Architect, Ingrain): Good afternoon team. Aaj hum Juhu luxury penthouse ke structural load aur ceiling air conditioning coordination karenge.\nPravin Shinde (HVAC Consultant): Sneha madam, living room me 4-way cassette units lagane the, lekin jo primary beam jaa rahi hai, uski clear depth 600mm hai. Agar false ceiling 300mm drop karenge, toh clear height 2.7m se kam ho jayegi.\nAr. Sneha Roy: 2.7m is non-negotiable for client Mr. Kapoor. Kya hum low-profile ducted units use kar sakte hain side perimeter pe?\nPravin Shinde: Haan, Daikin ke 200mm slim duct units perfect rahenge. But we need a 40mm drain line core cut through the shear wall.\nKaran Kothari (Structural Engineer): Shear wall me core cut karne se pehle rebar scanning compulsory hai. Main Monday ko Hilti scanner ke saath site pe inspector bhej raha hoon. Nobody will drill before that.\nAr. Sneha Roy: Agreed. Karan, please ensure core cut drawing is signed off by Tuesday. Aur terrace pe rainwater harvesting tank ki placement ka kya hua?\nKaran Kothari: Tank location water pump room ke upar shift kiya hai, column C4 load-tested hai.\nAr. Sneha Roy: Excellent. Action items: Pravin will issue slim duct layout by Wednesday, Karan will complete rebar scanning on Monday. Next review Friday 3 PM at Ingrain studio."
+    },
+    "mom": {
+      "meetingTitle": "Juhu Luxury Penthouse - Structural Load & HVAC Coordination",
+      "date": "Not specified",
+      "duration": "Not specified",
+      "detectedLanguage": "Hinglish (Hindi + English)",
+      "outputLanguage": "English",
+      "attendees": [
+        {
+          "name": "Ar. Sneha Roy",
+          "role": "Principal Architect",
+          "organization": "Ingrain Architects",
+          "isVerified": true
+        },
+        {
+          "name": "Pravin Shinde",
+          "role": "HVAC Consultant",
+          "organization": "Not specified",
+          "isVerified": true
+        },
+        {
+          "name": "Karan Kothari",
+          "role": "Structural Engineer",
+          "organization": "Not specified",
+          "isVerified": true
+        }
+      ],
+      "agendaTopics": [
+        "HVAC Ceiling Coordination & Clear Height Maintenance",
+        "Shear Wall Core Cutting Protocol",
+        "Terrace Rainwater Harvesting Tank Placement"
+      ],
+      "keyDiscussionPoints": [
+        {
+          "topic": "HVAC Ceiling Coordination",
+          "points": [
+            "Proposed 4-way cassette units in the living room required a 300mm false ceiling drop under a 600mm clear depth primary beam, reducing clear height below the 2.7m requirement.",
+            "To maintain the client's mandatory 2.7m clear height, the team agreed to switch to Daikin 200mm low-profile slim duct units placed along the side perimeter.",
+            "The slim duct layout requires a 40mm drain line core cut through the shear wall."
+          ]
+        },
+        {
+          "topic": "Shear Wall Core Cutting & Structural Integrity",
+          "points": [
+            "Compulsory rebar scanning using a Hilti scanner must be conducted prior to any core cutting in the shear wall.",
+            "No drilling operations are permitted on site until the rebar scan is completed and verified."
+          ]
+        },
+        {
+          "topic": "Terrace Rainwater Harvesting Tank Placement",
+          "points": [
+            "The rainwater harvesting tank has been shifted directly above the water pump room.",
+            "Column C4 has been load-tested and confirmed capable of supporting the relocated tank."
+          ]
+        }
+      ],
+      "decisionsTaken": [
+        "Maintain the 2.7m non-negotiable clear ceiling height for client Mr. Kapoor by using Daikin 200mm slim duct units on the side perimeter instead of 4-way cassette units.",
+        "Prohibit any core drilling into the shear wall until Hilti rebar scanning is completed.",
+        "Approve the shifted terrace rainwater harvesting tank placement above the water pump room following successful load testing of Column C4."
+      ],
+      "actionItems": [
+        {
+          "id": "act-1-mvtf8z0m",
+          "task": "Dispatch site inspector with Hilti scanner to complete rebar scanning on shear wall",
+          "responsiblePerson": "Karan Kothari",
+          "deadline": "Monday",
+          "status": "Pending"
+        },
+        {
+          "id": "act-2-mvtf8z0m",
+          "task": "Sign off on shear wall core cut drawing",
+          "responsiblePerson": "Karan Kothari",
+          "deadline": "Tuesday",
+          "status": "Pending"
+        },
+        {
+          "id": "act-3-mvtf8z0m",
+          "task": "Issue revised slim duct HVAC layout drawings",
+          "responsiblePerson": "Pravin Shinde",
+          "deadline": "Wednesday",
+          "status": "Pending"
+        }
+      ],
+      "pendingPoints": [
+        "Final sign-off on the shear wall core cut drawing pending rebar scanning results."
+      ],
+      "nextMeeting": "Friday at 3:00 PM at Ingrain studio",
+      "executiveSummary": "This coordination meeting for the Juhu luxury penthouse focused on critical structural load management and MEP/HVAC integration. The key challenge involved resolving a vertical clearance issue in the living room, where standard 4-way cassette units conflicted with a 600mm deep primary beam. To respect the client's strict 2.7m clear height requirement, the team finalized a switch to 200mm Daikin slim duct units routed along the perimeter.\n\nTo accommodate the new HVAC drain line, a 40mm core cut through the shear wall was proposed. Structural safety protocols were mandated, strictly prohibiting core drilling until a Hilti rebar scan is executed. Furthermore, structural integrity for the terrace rainwater harvesting tank relocation above the water pump room was verified and approved following column C4 load testing.\n\nKey action items include rebar scanning on Monday, core cut drawing approval by Tuesday, and delivery of the updated HVAC layout by Wednesday. The team will reconvene for a follow-up review on Friday at 3:00 PM at the Ingrain studio."
+    }
+  },
+  {
+    "id": "meet-mvtf802r",
+    "title": "Test",
+    "createdAt": "2026-10-29T10:49:14.116Z",
+    "date": "Not specified",
+    "duration": "Not specified",
+    "sourceType": "upload",
+    "status": "ready",
+    "detectedLanguage": "English",
+    "targetLanguage": "en",
+    "transcript": {
+      "fullText": "Architect: Let us check the beams. Engineer: Yes."
+    },
+    "mom": {
+      "meetingTitle": "Structural Review - Beam Inspection",
+      "date": "Not specified",
+      "duration": "Not specified",
+      "detectedLanguage": "English",
+      "outputLanguage": "English",
+      "attendees": [
+        {
+          "name": "Architect",
+          "role": "Architect",
+          "organization": "Ingrain Architects",
+          "isVerified": true
+        },
+        {
+          "name": "Engineer",
+          "role": "Structural Engineer",
+          "organization": "Not specified",
+          "isVerified": true
+        }
+      ],
+      "agendaTopics": [
+        "Structural Beam Inspection"
+      ],
+      "keyDiscussionPoints": [
+        {
+          "topic": "Structural Inspection",
+          "points": [
+            "The Architect proposed reviewing the structural beams.",
+            "The Engineer concurred to proceed with the check."
+          ]
+        }
+      ],
+      "decisionsTaken": [
+        "Proceed with checking the structural beams."
+      ],
+      "actionItems": [
+        {
+          "id": "act-1-mvtf83us",
+          "task": "Check the structural beams",
+          "responsiblePerson": "Not specified",
+          "deadline": "Not specified",
+          "status": "Pending"
+        }
+      ],
+      "pendingPoints": [
+        "Outcome and findings from the structural beam inspection"
+      ],
+      "nextMeeting": "Not specified",
+      "executiveSummary": "A brief alignment meeting was held between the Architect and the Engineer regarding the structural review of the project. The Architect initiated a request to inspect the structural beams, which was acknowledged and agreed upon by the Engineer.\n\nMoving forward, the primary focus will be conducting the necessary beam checks to ensure structural alignment and safety. Further steps and technical findings will be documented following the inspection."
+    }
+  },
+  {
+    "id": "meet-seed-01",
+    "title": "Bandra West Villa - Structural & MEP Coordination",
+    "createdAt": "2026-10-26T11:27:15.443Z",
+    "date": "26 Oct 2026",
+    "duration": "42 mins",
+    "sourceType": "upload",
+    "originalFileName": "bandra_villa_mep_review.mp3",
+    "fileMimeType": "audio/mp3",
+    "fileSize": 18450000,
+    "status": "ready",
+    "detectedLanguage": "Hinglish (Hindi + English)",
+    "targetLanguage": "en",
+    "transcript": {
+      "fullText": "Rahul Mehta (Lead Architect, Ingrain): Good morning team. Aaj hum Bandra West Villa ke Ground + 2 structural grid aur MEP shafts ko finalize karenge. Sunil ji, structural drawing review kiya aapne?\nSunil Deshmukh (Structural Consultant): Haan Rahul, cantilever balcony jo master bedroom ke bahar hai, usme hum 250mm thick post-tensioned slab use karenge. 150mm standard slab deflection limit cross kar rahi thi.\nRahul Mehta: That's a good catch. Client wanted completely column-free view below. Aur staircase cutout ke baare mein kya decision hai?\nSunil Deshmukh: Cutout shift kar sakte hain 300mm towards the east grid, beam clear hai. But we need BMC revised sanction before shuttering starts.\nVikram Patil (MEP Engineer): On the HVAC front, VRF outdoor units terrace pe place honge. But ducting route kitchen ke false ceiling se pass ho raha hai, clear height 2.8m maintain karni hai.\nRahul Mehta: Sunil ji, kya hum beam depth 450mm restrict kar sakte hain kitchen entry pe?\nSunil Deshmukh: Yes, I will calculate and share the revised steel reinforcement schedule by Thursday.\nVikram Patil: Also, main electrical meter room ka ventilation shaft plumbing pipe ke saath clash ho raha hai at basement level.\nRahul Mehta: The meter room shaft must be separated. Vikram, please coordinate with BMC electrical inspector on Tuesday for shaft clearance.\nRahul Mehta: Perfect. Next meeting will be on site this Saturday 11 AM with client Mr. Singhania.",
+      "segments": [
+        {
+          "speaker": "Rahul Mehta (Ingrain)",
+          "time": "00:00 - 05:12",
+          "text": "Introduction and structural grid review for Bandra Villa G+2.",
+          "language": "English + Hindi"
+        },
+        {
+          "speaker": "Sunil Deshmukh",
+          "time": "05:13 - 18:30",
+          "text": "Post-tensioned slab proposal for cantilever balcony and BMC approval requirement.",
+          "language": "English + Hindi"
+        },
+        {
+          "speaker": "Vikram Patil (MEP)",
+          "time": "18:31 - 32:45",
+          "text": "VRF HVAC ducting path and electrical shaft clash resolution.",
+          "language": "English"
+        },
+        {
+          "speaker": "Rahul Mehta (Ingrain)",
+          "time": "32:46 - 42:00",
+          "text": "Action plan, deadlines, and site meeting scheduling.",
+          "language": "English"
+        }
+      ]
+    },
+    "mom": {
+      "meetingTitle": "Bandra West Villa - Structural & MEP Coordination",
+      "date": "26 Oct 2026",
+      "duration": "42 mins",
+      "detectedLanguage": "Hinglish (Hindi + English)",
+      "outputLanguage": "English",
+      "attendees": [
+        {
+          "name": "Ar. Rahul Mehta",
+          "role": "Lead Architect",
+          "organization": "Ingrain Architects",
+          "isVerified": true
+        },
+        {
+          "name": "Er. Sunil Deshmukh",
+          "role": "Structural Consultant",
+          "organization": "Deshmukh & Associates",
+          "isVerified": true
+        },
+        {
+          "name": "Vikram Patil",
+          "role": "MEP Project Engineer",
+          "organization": "Apex MEP Consultants",
+          "isVerified": true
+        }
+      ],
+      "agendaTopics": [
+        "G+2 Cantilever Balcony Slab Thickness & Column-free View",
+        "Staircase Cutout 300mm East Shift and BMC Sanction",
+        "VRF HVAC False Ceiling Clear Height (2.8m)",
+        "Basement Electrical Meter Shaft vs Plumbing Clash Resolution"
+      ],
+      "keyDiscussionPoints": [
+        {
+          "topic": "Structural Grid & Cantilever Slab",
+          "points": [
+            "Standard 150mm slab deflected beyond permissible code; upgraded to 250mm post-tensioned (PT) slab to achieve seamless column-free vista.",
+            "Staircase cutout can safely be relocated 300mm east without compromising transverse load-bearing beams.",
+            "Revised structural submission mandatory for municipal BMC compliance prior to casting."
+          ]
+        },
+        {
+          "topic": "MEP & HVAC Integration",
+          "points": [
+            "VRF condenser units locked for terrace installation with vibration isolators.",
+            "Kitchen false ceiling requires minimum 2.8m finished clear height; beam depth to be restricted to 450mm.",
+            "Electrical meter room ventilation shaft clashes with main soil-waste stack at basement level and requires physical separation."
+          ]
+        }
+      ],
+      "decisionsTaken": [
+        "Approved 250mm post-tensioned slab for master bedroom cantilever balcony.",
+        "Approved 300mm eastward shift of staircase cutout.",
+        "Approved terrace placement for VRF outdoor HVAC condensers.",
+        "Decided that electrical meter room ventilation shaft must be completely isolated from plumbing lines."
+      ],
+      "actionItems": [
+        {
+          "id": "act-1",
+          "task": "Calculate and issue revised steel reinforcement schedule with 450mm beam depth",
+          "responsiblePerson": "Er. Sunil Deshmukh",
+          "deadline": "Thursday, 29 Oct 2026",
+          "status": "Pending"
+        },
+        {
+          "id": "act-2",
+          "task": "Submit revised municipal structural drawings to BMC for sanction",
+          "responsiblePerson": "Not specified",
+          "deadline": "Prior to shuttering",
+          "status": "Pending"
+        },
+        {
+          "id": "act-3",
+          "task": "Inspect basement shaft clash and meet BMC Electrical Inspector for clearance",
+          "responsiblePerson": "Vikram Patil",
+          "deadline": "Tuesday, 27 Oct 2026",
+          "status": "In Progress"
+        },
+        {
+          "id": "act-4",
+          "task": "Issue coordinated RCP (Reflected Ceiling Plan) for kitchen with 2.8m clearance",
+          "responsiblePerson": "Ar. Rahul Mehta",
+          "deadline": "Friday, 30 Oct 2026",
+          "status": "Pending"
+        }
+      ],
+      "pendingPoints": [
+        "BMC Electrical Inspector formal clearance letter for basement meter room.",
+        "Confirmation of post-tensioning specialist contractor quotation."
+      ],
+      "nextMeeting": "Saturday, 31 Oct 2026 at 11:00 AM on site with Client Mr. Singhania",
+      "executiveSummary": "Ingrain Architects conducted an in-depth structural and MEP technical coordination session for the Bandra West Villa. Key structural solutions were finalized including adopting a 250mm post-tensioned cantilever slab to preserve unobstructed sightlines and relocating the staircase opening. On the MEP front, strict 2.8m kitchen ceiling clearance parameters were established alongside a critical action item to isolate the basement electrical ventilation shaft ahead of municipal inspections."
+    }
+  },
+  {
+    "id": "meet-seed-02",
+    "title": "Pune Bungalow - Facade Louvers & Stone Selection (मराठी-English)",
+    "createdAt": "2026-10-23T11:27:15.443Z",
+    "date": "23 Oct 2026",
+    "duration": "31 mins",
+    "sourceType": "upload",
+    "originalFileName": "pune_bungalow_facade.m4a",
+    "fileMimeType": "audio/m4a",
+    "fileSize": 12200000,
+    "status": "ready",
+    "detectedLanguage": "Marathi-English (मराठी + English)",
+    "targetLanguage": "mr",
+    "transcript": {
+      "fullText": "अमेय जोशी (प्रिन्सिपल आर्किटेक्ट, Ingrain): नमस्कार सर्वांना. आज आपण पुणे बाणेरच्या रो-हाऊस बंगल्याच्या दर्शनी भागाची (Elevation) सामग्री आणि अॅल्युमिनियम ल्युव्हर्स (Louvers) अंतिम करणार आहोत.\nसचिन तांबडे (क्लायंट प्रतिनिधी): हो अमेय, वेस्टर्न साईडला दुपारचे ऊन खूप जास्त असते. त्यामुळे heat radiation कमी होणे खूप गरजेचे आहे.\nअमेय जोशी: बरोबर. आम्ही 75mm x 25mm extruded aluminium fins विथ लाकडी पावडर कोटिंग (wood-grain finish) सुचवत आहोत. यामुळे thermal insulation मिळेल आणि modern aesthetic दिसेल.\nसचिन तांबडे: छान. आणि तळमजल्यावरील दगडी क्लेडिंगसाठी काय पर्याय आहेत? धोलपूर स्टोन की जोधपूर सँडस्टोन?\nअमेय जोशी: मुंबई-पुण्याच्या पावसाळी हवामानात जोधपूर सँडस्टोन जास्त टिकाऊ ठरतो. वॉटरप्रूफ सीलर लावून आपण 25mm dry stone cladding करू शकतो.\nसचिन तांबडे: ठीक आहे, जोधपूर स्टोन फायनल करा. कोस्टिंग आणि सॅम्पल्स कधी दाखवणार?\nअमेय जोशी: आमची टीम सोमवारी सकाळी 3 फिनिशिंग सॅम्पल्स साईटवर पाठवेल. कॉन्ट्रॅक्टरने बुधवारपर्यंत दरपत्रक (BOQ) सादर करायचे आहे."
+    },
+    "mom": {
+      "meetingTitle": "पुणे बंगला - दर्शनी भाग (Elevation) आणि सामग्री निवड",
+      "date": "23 Oct 2026",
+      "duration": "31 mins",
+      "detectedLanguage": "Marathi-English (मराठी + English)",
+      "outputLanguage": "Marathi",
+      "attendees": [
+        {
+          "name": "आर्किटेक्ट अमेय जोशी",
+          "role": "प्रिन्सिपल आर्किटेक्ट",
+          "organization": "Ingrain Architects",
+          "isVerified": true
+        },
+        {
+          "name": "श्री. सचिन तांबडे",
+          "role": "क्लायंट प्रतिनिधी",
+          "organization": "तांबडे गृहप्रकल्प",
+          "isVerified": true
+        }
+      ],
+      "agendaTopics": [
+        "पश्चिम दिशेसाठी थर्मल इन्सुलेशन आणि अल्युमिनियम ल्युव्हर्स",
+        "तळमजला दर्शनी भिंतीसाठी दगडी क्लेडिंग (Stone Cladding) निवड",
+        "मटेरिअल सॅम्पल्स आणि दरपत्रक (BOQ) वेळापत्रक"
+      ],
+      "keyDiscussionPoints": [
+        {
+          "topic": "दर्शनी भाग व सोलर शेडिंग",
+          "points": [
+            "दुपारच्या कडक उन्हामुळे निर्माण होणारी उष्णता रोखण्यासाठी 75x25mm अल्युमिनियम ल्युव्हर्स फायनल करण्यात आले.",
+            "वुड-ग्रेन पावडर कोटिंग फिनिशमुळे लाकडाचा नैसर्गिक लुक आणि अल्युमिनियमची टिकाऊपणा दोन्ही साध्य होईल."
+          ]
+        },
+        {
+          "topic": "दगडी क्लेडिंग",
+          "points": [
+            "पावसाळी वातावरणाचा विचार करून धोलपूर ऐवजी अधिक टिकाऊ जोधपूर सँडस्टोनची निवड झाली.",
+            "ड्राय स्टोन क्लेडिंग विथ वॉटरप्रूफ सीलंट पद्धतीने काम करण्याचे निश्चित झाले."
+          ]
+        }
+      ],
+      "decisionsTaken": [
+        "पश्चिम दर्शनी भागासाठी वुड-ग्रेन फिनिश असलेले अल्युमिनियम ल्युव्हर्स मंजूर.",
+        "तळमजल्यावरील दर्शनी भिंतींसाठी २५ मिमी जोधपूर सँडस्टोन ड्राय क्लेडिंग मंजूर."
+      ],
+      "actionItems": [
+        {
+          "id": "act-p1",
+          "task": "जोधपूर सँडस्टोनचे ३ फिनिशिंग सॅम्पल्स साईटवर पाठवणे",
+          "responsiblePerson": "आर्किटेक्ट अमेय जोशी",
+          "deadline": "सोमवार, २६ ऑक्टोबर २०२६",
+          "status": "Completed"
+        },
+        {
+          "id": "act-p2",
+          "task": "अल्युमिनियम ल्युव्हर्स आणि स्टोन क्लेडिंगचे अंतिम BOQ दरपत्रक सादर करणे",
+          "responsiblePerson": "साईट कॉन्ट्रॅक्टर (Not specified)",
+          "deadline": "बुधवार, २८ ऑक्टोबर २०२६",
+          "status": "Pending"
+        }
+      ],
+      "pendingPoints": [
+        "स्टोन सप्लायरकडून लॉट उपलब्धतेची खात्री."
+      ],
+      "nextMeeting": "पुढील आठवड्यात गुरुवारी दुपारी ३:०० वाजता",
+      "executiveSummary": "पुणे बाणेर बंगल्याच्या दर्शनी भागाच्या रचनेबाबत महत्वपूर्ण निर्णय घेण्यात आले. पश्चिमेकडील तीव्र उष्णता रोखण्यासाठी वुड-ग्रेन अल्युमिनियम ल्युव्हर्स आणि बाहेरील भिंतींसाठी २५ मिमी जोधपूर सँडस्टोन ड्राय क्लेडिंगची निवड निश्चित करण्यात आली."
+    }
+  }
+]
