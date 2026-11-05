@@ -1,5 +1,137 @@
 [
   {
+    "id": "meet-live-mvur17li",
+    "title": "Bandra Site Review (Hindi Live Audio)",
+    "createdAt": "2026-10-30T09:07:33.942Z",
+    "date": "30 Oct 2026",
+    "duration": "2 mins",
+    "sourceType": "live_recording",
+    "originalFileName": "live_mic_recording.webm",
+    "fileMimeType": "audio/webm",
+    "fileSize": 236089,
+    "filePath": "/app/applet/data/uploads/rec-1793351253931-654472.webm",
+    "status": "ready",
+    "detectedLanguage": "Hinglish (Hindi + English)",
+    "targetLanguage": "en",
+    "transcript": {
+      "fullText": "वहां से लेके कंप्लीट किया है। हां, वो एक देख लेंगे कैसे पॉज़ होता है। हम्म। ये है क्या वो? हां, 2 लाख स्क्वायर फीट का काम किया है। टोटली"
+    },
+    "mom": {
+      "meetingTitle": "Project Review - General Progress",
+      "date": "Not specified",
+      "duration": "Not specified",
+      "detectedLanguage": "Hinglish (Hindi + English)",
+      "outputLanguage": "English",
+      "attendees": [
+        {
+          "name": "Not specified",
+          "role": "Not specified",
+          "organization": "Ingrain Architects",
+          "isVerified": false
+        }
+      ],
+      "agendaTopics": [
+        "Project Completion Status",
+        "Scope Verification"
+      ],
+      "keyDiscussionPoints": [
+        {
+          "topic": "Project Scope and Delivery",
+          "points": [
+            "Confirmation of completion for the discussed project segment.",
+            "Discussion regarding the execution of 200,000 square feet of architectural/construction work.",
+            "Internal review planned for phasing and pause points in the workflow."
+          ]
+        }
+      ],
+      "decisionsTaken": [
+        "The 200,000 square feet project scope is acknowledged as completed.",
+        "Project phasing and pause mechanisms are to be formally reviewed."
+      ],
+      "actionItems": [
+        {
+          "id": "act-1-mvur1b19",
+          "task": "Review and finalize phasing/pause mechanism for the 200,000 square feet project scope.",
+          "responsiblePerson": "Not specified",
+          "deadline": "Not specified",
+          "status": "Pending"
+        }
+      ],
+      "pendingPoints": [
+        "Finalization of project phasing strategy."
+      ],
+      "nextMeeting": "Not specified",
+      "executiveSummary": "The meeting focused on the status of a large-scale project encompassing 200,000 square feet. It was confirmed that the current scope has been completed successfully.\n\nGoing forward, the team will evaluate the phasing and interruption points of the project to ensure operational alignment. No further specific deadlines were established at this time."
+    }
+  },
+  {
+    "id": "meet-live-mvuqtxno",
+    "title": "Test Live Mic",
+    "createdAt": "2026-10-30T09:01:54.468Z",
+    "date": "30 Oct 2026",
+    "duration": "1 min",
+    "sourceType": "live_recording",
+    "originalFileName": "live_mic_recording.webm",
+    "fileMimeType": "audio/wav",
+    "fileSize": 16044,
+    "filePath": "/app/applet/data/uploads/rec-1793350914465-446963.wav",
+    "status": "ready",
+    "detectedLanguage": "None detected",
+    "targetLanguage": "en",
+    "transcript": {
+      "fullText": "[No discernible speech detected in recording]"
+    },
+    "mom": {
+      "meetingTitle": "Empty Recording / No Discussion Recorded",
+      "date": "Not specified",
+      "duration": "Not specified",
+      "detectedLanguage": "None detected",
+      "outputLanguage": "English",
+      "attendees": [],
+      "agendaTopics": [],
+      "keyDiscussionPoints": [],
+      "decisionsTaken": [],
+      "actionItems": [],
+      "pendingPoints": [],
+      "nextMeeting": "Not scheduled / Not specified",
+      "executiveSummary": "No discernible speech or discussion was detected in the provided audio transcript. As a result, no architectural decisions, project updates, or action items could be identified or documented."
+    }
+  },
+  {
+    "id": "meet-live-mvuqs4rx",
+    "title": "Test Live",
+    "createdAt": "2026-10-30T09:00:30.381Z",
+    "date": "30 Oct 2026",
+    "duration": "5 mins",
+    "sourceType": "live_recording",
+    "originalFileName": "live_mic_recording.webm",
+    "fileMimeType": "audio/webm",
+    "fileSize": 978,
+    "filePath": "/app/applet/data/uploads/rec-1793350830376-40969.webm",
+    "status": "failed",
+    "detectedLanguage": "Detecting...",
+    "targetLanguage": "en",
+    "transcript": {
+      "fullText": "Transcribing live audio..."
+    },
+    "mom": {
+      "meetingTitle": "Test Live",
+      "date": "30 Oct 2026",
+      "duration": "5 mins",
+      "detectedLanguage": "Detecting...",
+      "outputLanguage": "English",
+      "attendees": [],
+      "agendaTopics": [],
+      "keyDiscussionPoints": [],
+      "decisionsTaken": [],
+      "actionItems": [],
+      "pendingPoints": [],
+      "nextMeeting": "Not specified",
+      "executiveSummary": "Generating MOM..."
+    },
+    "error": "{\"error\":{\"code\":400,\"message\":\"Request contains an invalid argument.\",\"status\":\"INVALID_ARGUMENT\"}}"
+  },
+  {
     "id": "meet-mvtf8os0",
     "title": "Juhu Luxury Penthouse - Structural Load & HVAC Coordination",
     "createdAt": "2026-10-29T10:49:54.502Z",

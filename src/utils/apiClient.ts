@@ -18,12 +18,22 @@ export async function safeFetchJson<T = any>(
   // Check if server returned HTML instead of JSON
   if (!contentType.includes('application/json')) {
     const textSnippet = await response.text().catch(() => '');
+    const isWarmupOrProxy =
+      textSnippet.includes('warmup') ||
+      textSnippet.includes('Warmup') ||
+      textSnippet.includes('502') ||
+      textSnippet.includes('504') ||
+      textSnippet.includes('Gateway');
+
+    if (isWarmupOrProxy) {
+      throw new Error('The transcription server was temporarily warming up. Please try again in a moment.');
+    }
     if (!response.ok) {
       throw new Error(`Server returned HTTP ${response.status} (${response.statusText || 'Error'})`);
     }
     // If status was 200 but returned HTML, an API route fell through or was intercepted
     console.warn(`[INGRAIN MEET AI] Received non-JSON response for ${input}:`, textSnippet.slice(0, 120));
-    throw new Error('Server returned an unexpected response. Please try again.');
+    throw new Error('Transcription service connection was interrupted. Please try again.');
   }
 
   let data: any;
