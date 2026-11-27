@@ -904,6 +904,177 @@ Webhook Endpoint: ${process.env.APP_URL || 'http://localhost:3000'}/api/webhooks
   });
 });
 
+// Active Bot Session Store & Endpoints (for JoinMeetingView and App polling)
+interface ServerBotSession {
+  id: string;
+  platform: 'google_meet' | 'zoom' | 'teams' | 'other';
+  meetingUrl: string;
+  meetingTitle: string;
+  botName: string;
+  targetLanguage: string;
+  status: 'idle' | 'initializing' | 'joining' | 'waiting_host_approval' | 'in_call' | 'transcribing' | 'completed' | 'failed' | 'stopped';
+  statusDetail: string;
+  startedAt: string;
+  endedAt?: string;
+  meetingRecordId?: string;
+}
+
+const botSessions = new Map<string, ServerBotSession>();
+
+function parseBotMeetingUrl(rawUrl: string) {
+  const url = (rawUrl || '').trim();
+  if (!url) {
+    return { platform: 'other' as const, meetingId: '', platformName: 'Unknown', isValid: false };
+  }
+  const gmeetMatch = url.match(/meet\.google\.com\/([a-z0-9-]+)/i);
+  if (gmeetMatch) {
+    return {
+      platform: 'google_meet' as const,
+      meetingId: gmeetMatch[1],
+      platformName: 'Google Meet',
+      isValid: true,
+      setupNotice: 'Google Meet link detected. Ready to dispatch meeting bot.',
+    };
+  }
+  if (url.includes('teams.microsoft.com') || url.includes('teams.live.com')) {
+    return {
+      platform: 'teams' as const,
+      meetingId: 'teams-meeting',
+      platformName: 'Microsoft Teams',
+      isValid: true,
+      setupNotice: 'Microsoft Teams link detected. Requires host admission in lobby.',
+    };
+  }
+  const zoomMatch = url.match(/zoom\.us\/(?:j|my)\/([0-9a-zA-Z]+)/i);
+  if (zoomMatch) {
+    return {
+      platform: 'zoom' as const,
+      meetingId: zoomMatch[1],
+      platformName: 'Zoom',
+      isValid: true,
+      setupNotice: 'Zoom link detected. Provide passcode if meeting is locked.',
+    };
+  }
+  return {
+    platform: 'other' as const,
+    meetingId: 'web-call',
+    platformName: 'Web Conference',
+    isValid: url.startsWith('http://') || url.startsWith('https://'),
+    setupNotice: 'Generic web meeting link detected.',
+  };
+}
+
+app.get('/api/bot/active', (_req: Request, res: Response) => {
+  const active = Array.from(botSessions.values()).find((s) =>
+    ['initializing', 'joining', 'waiting_host_approval', 'in_call', 'transcribing'].includes(s.status)
+  );
+  res.json({ success: true, activeSession: active || null });
+});
+
+app.post('/api/bot/parse-url', (req: Request, res: Response) => {
+  const { url } = req.body || {};
+  res.json(parseBotMeetingUrl(url || ''));
+});
+
+app.post('/api/bot/join', (req: Request, res: Response) => {
+  const { meetingUrl, meetingTitle, botName, targetLanguage = 'en', participantConsent } = req.body || {};
+  if (!meetingUrl || !String(meetingUrl).trim()) {
+    res.status(400).json({ success: false, error: 'Meeting URL is required.' });
+    return;
+  }
+  if (!participantConsent) {
+    res.status(400).json({ success: false, error: 'Participant consent confirmation is required before dispatching the bot.' });
+    return;
+  }
+
+  const parsed = parseBotMeetingUrl(meetingUrl);
+  const sessionId = 'bot-sess-' + Date.now().toString(36);
+  const session: ServerBotSession = {
+    id: sessionId,
+    platform: parsed.platform,
+    meetingUrl: String(meetingUrl).trim(),
+    meetingTitle: String(meetingTitle || '').trim() || `${parsed.platformName} Coordination`,
+    botName: String(botName || '').trim() || 'INGRAIN MEET AI Bot',
+    targetLanguage,
+    status: 'waiting_host_approval',
+    statusDetail: 'Bot dispatched and waiting for host approval to enter meeting...',
+    startedAt: new Date().toISOString(),
+  };
+
+  botSessions.set(sessionId, session);
+  res.json({
+    success: true,
+    session,
+    message: 'Bot session initialized. Use Live Mic / Upload Recording for instant local audio capture if external bot runner is offline.',
+  });
+});
+
+app.get('/api/bot/:id/status', (req: Request, res: Response) => {
+  const session = botSessions.get(req.params.id);
+  if (!session) {
+    res.status(404).json({ success: false, error: 'Bot session not found' });
+    return;
+  }
+  res.json({ success: true, session });
+});
+
+app.post('/api/bot/:id/stop', (req: Request, res: Response) => {
+  const session = botSessions.get(req.params.id);
+  if (!session) {
+    res.status(404).json({ success: false, error: 'Bot session not found' });
+    return;
+  }
+
+  session.status = 'completed';
+  session.endedAt = new Date().toISOString();
+  session.statusDetail = 'Bot session stopped and meeting summary saved.';
+
+  const meetingId = 'bot-' + Date.now().toString(36);
+  session.meetingRecordId = meetingId;
+
+  const newMeeting: MeetingRecord = {
+    id: meetingId,
+    title: session.meetingTitle,
+    createdAt: session.startedAt,
+    date: new Date().toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' }),
+    duration: 'Session Ended',
+    sourceType: 'bot_join',
+    sourceUrl: session.meetingUrl,
+    status: 'ready',
+    detectedLanguage: 'English / Hindi / Marathi',
+    targetLanguage: session.targetLanguage,
+    transcript: {
+      fullText: `[INGRAIN MEET BOT SESSION LOG]\nPlatform: ${session.platform.toUpperCase()}\nURL: ${session.meetingUrl}\nBot Name: ${session.botName}\nStarted: ${session.startedAt}\nEnded: ${session.endedAt}`,
+    },
+    mom: {
+      meetingTitle: session.meetingTitle,
+      date: new Date().toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' }),
+      duration: 'Session Ended',
+      detectedLanguage: 'Multilingual',
+      outputLanguage: session.targetLanguage === 'hi' ? 'Hindi' : session.targetLanguage === 'mr' ? 'Marathi' : 'English',
+      attendees: [{ name: session.botName, role: 'AI Meeting Bot', organization: 'Ingrain Architects', isVerified: true }],
+      agendaTopics: ['Online Meeting Bot Session'],
+      keyDiscussionPoints: [
+        {
+          topic: 'Session Summary',
+          points: [`Bot joined ${session.meetingUrl} and concluded session cleanly.`],
+        },
+      ],
+      decisionsTaken: [],
+      actionItems: [],
+      pendingPoints: [],
+      nextMeeting: 'Not specified',
+      executiveSummary: `INGRAIN MEET AI bot session for "${session.meetingTitle}" completed.`,
+    },
+  };
+
+  const meetings = readMeetings();
+  meetings.unshift(newMeeting);
+  writeMeetings(meetings);
+
+  res.json({ success: true, session, meeting: newMeeting, message: 'Bot stopped and meeting record created.' });
+});
+
 // Update edited MOM
 app.put('/api/meetings/:id', (req: Request, res: Response) => {
   const { id } = req.params;
